@@ -1,0 +1,84 @@
+{
+  "faq": [
+    {
+      "id": 1,
+      "question": "What are the opening hours of the Vilnius City Museum?",
+      "answer": "The Vilnius City Museum (Vilniaus miesto muziejus) at Pilies g. 4 is open Tuesday to Sunday from 10:00 to 18:00. Closed on Mondays. Last admission 30 minutes before closing.",
+      "category": "attractions",
+      "source": "Vilnius City Museum Official Website",
+      "source_url": "https://vilniuscitymuseum.lt/en/visiting-information/"
+    },
+    {
+      "id": 2,
+      "question": "How much does it cost to visit the Gediminas Castle Tower?",
+      "answer": "Adult tickets to Gediminas Castle Tower cost €6.00. Students, seniors, and children (7-18 years) pay €3.00. Children under 7 enter free. Family ticket (2 adults + children) is €14.00. Funicular ride is €2.00 one way or €3.00 round trip.",
+      "category": "attractions",
+      "source": "Gediminas Castle Tower Official Website",
+      "source_url": "https://gediminaspilis.lt/en/tickets/"
+    },
+    {
+      "id": 3,
+      "question": "Where can I find Vilnius public transportation schedules?",
+      "answer": "Vilnius public transport schedules are available on the Vilniecio kortelė website and mobile app. Real-time arrivals can be tracked via the 'Trafi' or 'Moovit' apps. Printed timetables are at major bus stops and the Vilnius Bus Station information desk.",
+      "category": "transportation",
+      "source": "Vilnius Public Transport (Susisiekimo paslaugos)",
+      "source_url": "https://www.vilniustransport.lt/en/"
+    },
+    {
+      "id": 4,
+      "question": "What are the best restaurants for traditional Lithuanian cuisine in Vilnius?",
+      "answer": "Top picks for traditional Lithuanian cuisine: 'Senoji Trobelė' (authentic peasant dishes, $$), 'Lokys' (medieval cellar restaurant with game meats, $$$), 'Bernelių Užeiga' (hearty portions in historic setting, $$). All are in the Old Town near Pilies Street.",
+      "category": "dining",
+      "source": "Vilnius Tourism Official Restaurant Guide",
+      "source_url": "https://www.vilnius-tourism.lt/en/eat-drink/restaurants/"
+    },
+    {
+      "id": 5,
+      "question": "Is there free WiFi in Vilnius Old Town?",
+      "answer": "Yes, free public WiFi is available in Vilnius Old Town at Cathedral Square, Town Hall Square, and along Pilies Street. Network name: 'Vilnius_Free_WiFi'. No password required. Also available in Vilnius Airport, public libraries, and municipal buildings.",
+      "category": "services",
+      "source": "Vilnius Municipal Government IT Department",
+      "source_url": "https://www.vilnius.lt/en/living-in-vilnius/free-wifi/"
+    },
+    {
+      "id": 6,
+      "question": "What are the parking options near Vilnius Old Town?",
+      "answer": "Main parking options near Old Town: (1) 'Congress Hall' underground garage - 300 spaces, €2.00/hour, €15.00/day max. (2) 'Rotušės' surface lot near Town Hall - 80 spaces, €1.50/hour. (3) Street parking in Zone A - €2.00/hour, 2-hour limit Mon-Fri 8:00-18:00. Free on Sundays and public holidays.",
+      "category": "transportation",
+      "source": "Vilnius Parking Authority (Vilniaus parkuoti)",
+      "source_url": "https://parkuoti.vilnius.lt/en/parking-zones/"
+    },
+    {
+      "id": 7,
+      "question": "Are guided walking tours available in Vilnius?",
+      "answer": "Yes, free guided walking tours depart daily at 11:00 and 14:00 from the Vilnius Tourist Information Centre (Cathedral Square). Tours last 2.5 hours, cover Old Town UNESCO highlights. No booking needed for groups under 10. Private tours available from €80/group. Tours run in English, Lithuanian, Russian, Polish.",
+      "category": "tours",
+      "source": "Vilnius Tourist Information Centre",
+      "source_url": "https://www.vilnius-tourism.lt/en/plan-your-visit/guided-tours/"
+    },
+    {
+      "id": 8,
+      "question": "What is the best time of year to visit Vilnius?",
+      "answer": "Late spring (May-June) and early autumn (September) offer mild weather (15-20°C), fewer crowds, and lower accommodation prices. Summer (July-August) is peak season with festivals but higher prices and more tourists. Winter (December-February) has Christmas markets but temperatures often below 0°C with snow.",
+      "category": "general",
+      "source": "Vilnius Tourism Board Seasonal Guide",
+      "source_url": "https://www.vilnius-tourism.lt/en/plan-your-visit/best-time-to-visit/"
+    },
+    {
+      "id": 9,
+      "question": "Where can I rent a bicycle in Vilnius?",
+      "answer": "Vilnius has Cyclocity city bike system with 40+ stations across the city center. Register via the 'Cyclocity Vilnius' app or at any station. Rates: €1.00/30 min, €4.00/hour, €12.00/day. First 30 minutes free for registered users. E-scooters also available via Bolt, CityBee apps.",
+      "category": "transportation",
+      "source": "Cyclocity Vilnius Official Website",
+      "source_url": "https://vilnius.cyclocity.eu/en/"
+    },
+    {
+      "id": 10,
+      "question": "Are there any free attractions in Vilnius?",
+      "answer": "Yes: Vilnius Cathedral (free entry), St. Anne's Church (free), Gediminas Castle Hill (free to walk up, tower is paid), Bernardine Garden (free), Užupis Republic district (free to explore), Street art in Šnipiškės, all public parks (Vingis Park, Kalnai Park), and Vilnius University Library courtyard (free).",
+      "category": "attractions",
+      "source": "Vilnius Tourism Board Free Attractions List",
+      "source_url": "https://www.vilnius-tourism.lt/en/see-do/free-attractions/"
+    }
+  ]
+}
